@@ -1,8 +1,14 @@
-﻿.venv/
+﻿# venv & caches
+.venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-.vscode/
+
+# data & models (원본/중간산물/가중치)
 data/raw/
 data/interim/
 models/
+reports/figures/
+
+# vscode
+.vscode/

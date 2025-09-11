@@ -3,6 +3,5 @@ numpy
 scikit-learn
 statsmodels
 matplotlib
-pmdarima
 tqdm
 jupyter
